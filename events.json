@@ -1,0 +1,50 @@
+{
+  "onset": {
+    "Description": "Event onset time from CTF MarkerFile / stimulus trigger",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index in 1200 Hz MEG recording",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "MNE-BIDS integer event code mapped to trial_type",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "FirstC",
+      "2": "Ident",
+      "3": "LastC",
+      "4": "SNR1",
+      "5": "SNR2",
+      "6": "SNR3",
+      "7": "Syllable",
+      "8": "Vowel",
+      "9": "btnDiff",
+      "10": "btnIdent",
+      "11": "btnSkip"
+    }
+  },
+  "trial_type": {
+    "Description": "CTF MarkerFile.mrk / Presentation stimulus & button-press trigger label",
+    "Levels": {
+      "FirstC": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "Ident": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "LastC": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "SNR1": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "SNR2": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "SNR3": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "Syllable": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "Vowel": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "btnDiff": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "btnIdent": "CTF stimulus/response marker label recorded in MarkerFile.mrk",
+      "btnSkip": "CTF stimulus/response marker label recorded in MarkerFile.mrk"
+    },
+    "LongName": "Event category"
+  }
+}

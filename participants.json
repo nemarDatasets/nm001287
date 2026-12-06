@@ -1,0 +1,51 @@
+{
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "handedness": {
+    "Description": "Self-reported handedness"
+  },
+  "education": {
+    "Description": "Years of education",
+    "Units": "years"
+  },
+  "musician": {
+    "Description": "Musicianship indicator (0 = no, 1 = yes)"
+  },
+  "english_age": {
+    "Description": "Age of acquisition of English",
+    "Units": "years"
+  },
+  "prefer_language": {
+    "Description": "Preferred language at home and work"
+  },
+  "hearing_status": {
+    "Description": "Self-reported hearing status (1 = excellent to 5 = poor)"
+  },
+  "bestpta": {
+    "Description": "Best pure-tone average threshold between left and right ear",
+    "Units": "dB HL"
+  },
+  "d": {
+    "Description": "Overall behavioral sensitivity (d-prime)"
+  },
+  "c": {
+    "Description": "Overall response bias"
+  },
+  "all_hit": {
+    "Description": "Overall phonological discrimination accuracy",
+    "Units": "percent"
+  },
+  "all_rt": {
+    "Description": "Overall reaction time",
+    "Units": "ms"
+  }
+}

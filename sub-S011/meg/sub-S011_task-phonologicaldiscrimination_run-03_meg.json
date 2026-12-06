@@ -1,0 +1,29 @@
+{
+  "TaskName": "Auditory Phonological Discrimination in Speech-in-Noise",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 3
+    }
+  },
+  "RecordingDuration": 342.6925,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 275,
+  "MEGREFChannelCount": 28,
+  "ContinuousHeadLocalization": true,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 35,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Discrimination of pairs of Canadian-English consonant-vowel-consonant words embedded in speech-shaped noise (+3, 0, -3 dB SNR; Perron et al., 2024).",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Rotman Research Institute, Baycrest Academy for Research and Education, Toronto, Canada"
+}
