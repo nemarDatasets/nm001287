@@ -1,0 +1,94 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maxime Perron": {
+      "orcid": "0000-0001-7015-5858",
+      "affiliations": [
+        {
+          "name": "University of Toronto"
+        }
+      ]
+    },
+    "Bernhard Ross": {
+      "orcid": "0000-0001-7290-631X"
+    },
+    "Claude Alain": {
+      "orcid": "0000-0003-4459-1538",
+      "affiliations": [
+        {
+          "name": "Rotman Research Institute"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5683/SP3/WLOAC6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/cercor/bhae369",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001287",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001287",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Left Motor Cortex Contributes to Auditory Phonological Discrimination",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "96.27 GB (192 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 32 healthy young adults performing an auditory consonant-vowel-consonant phonological discrimination task in speech-shaped noise at +3, 0, and -3 dB SNR. The dataset includes 190 usable experimental runs converted to BIDS-MEG format, along with behavioral and demographic measures and stimulus/response event markers. It supports investigation of the contribution of left motor cortex to auditory phonological discrimination.",
+  "methods_description": "MEG was recorded with a 275-channel whole-head axial gradiometer CTF system at 1200 Hz (300 Hz online low-pass, third-order synthetic gradiometer) at the Rotman Research Institute, Baycrest. Participants judged pairs of Canadian-English monosyllabic CVC words in speech-shaped noise as identical or different. Original CTF .ds data were converted to header-anonymized .fif files with MNE-Python and MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "phonological discrimination"
+    },
+    {
+      "term": "speech in noise"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    }
+  ],
+  "source_hash": "0d651691574615c7dd40256197f11fa4deb43ef34438105c220b30fbed613cad"
+}
