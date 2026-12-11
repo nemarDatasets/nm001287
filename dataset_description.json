@@ -1,33 +1,33 @@
 {
-  "Name": "Left Motor Cortex Contributes to Auditory Phonological Discrimination",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Authors": [
-    "Maxime Perron",
-    "Bernhard Ross",
-    "Claude Alain"
-  ],
-  "GeneratedBy": [
-    {
-      "Name": "MNE-BIDS",
-      "Version": "0.20.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
-    }
-  ],
-  "License": "CC-BY-NC-4.0",
-  "Version": "1.0.1",
-  "EthicsApprovals": [
-    "This study was approved by the Baycrest Research Ethics Board (project #19-33). All participants provided written informed consent and received financial compensation for their time."
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.1093/cercor/bhae369"
-  ],
-  "SourceDatasets": [
-    {
-      "URL": "https://doi.org/10.5683/SP3/WLOAC6",
-      "DOI": "10.5683/SP3/WLOAC6",
-      "Version": "1.0"
-    }
-  ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+    "Name": "Left Motor Cortex Contributes to Auditory Phonological Discrimination",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Maxime Perron",
+        "Bernhard Ross",
+        "Claude Alain"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "MNE-BIDS",
+            "Version": "0.20.0",
+            "CodeURL": "https://mne.tools/mne-bids/"
+        }
+    ],
+    "License": "CC-BY-NC-4.0",
+    "Version": "1.0.2",
+    "EthicsApprovals": [
+        "This study was approved by the Baycrest Research Ethics Board (project #19-33). All participants provided written informed consent and received financial compensation for their time."
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1093/cercor/bhae369"
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "https://doi.org/10.5683/SP3/WLOAC6",
+            "DOI": "10.5683/SP3/WLOAC6",
+            "Version": "1.0"
+        }
+    ],
+    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
