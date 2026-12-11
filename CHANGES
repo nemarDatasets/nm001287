@@ -1,2 +1,2 @@
-1.0.0 2026-12-06
+1.0.0 2026-12-11
   - Initial BIDS-MEG FIF conversion (header-anonymized from CTF .ds, 32 participants, 190 usable runs) from Borealis Dataverse 10.5683/SP3/WLOAC6.
