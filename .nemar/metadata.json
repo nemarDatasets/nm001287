@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Motor Cortex Contributes to Auditory Phonological Discrimination",
-  "description": "Whole-head 275-channel CTF magnetoencephalography (MEG) recordings from 32 healthy young adults performing an auditory consonant-vowel-consonant phonological discrimination task in speech-shaped noise at +3, 0, and -3 dB SNR. The dataset contains 190 usable experimental runs (~17.8 hours) converted to BIDS-MEG .fif format, with behavioral measures and stimulus/response event markers. It supports investigation of the contribution of left motor cortex to auditory phonological discrimination.",
-  "methods_description": "MEG was recorded with a 275-channel whole-head axial gradiometer CTF system at 1200 Hz (300 Hz online low-pass, third-order synthetic gradiometers) at the Rotman Research Institute, Baycrest. Participants judged pairs of Canadian-English monosyllabic CVC words embedded in speech-shaped noise as identical or different. Original CTF .ds data were converted to header-anonymized .fif files using MNE-Python and MNE-BIDS.",
+  "description": "Whole-head 275-channel CTF magnetoencephalography recordings from 32 healthy young adults performing an auditory consonant-vowel-consonant phonological discrimination task in speech-shaped noise at +3, 0, and -3 dB SNR. The dataset comprises 190 usable continuous runs (about 17.8 hours), converted to BIDS-MEG .fif format with event markers and behavioural/demographic measures. It supports investigation of the contribution of left motor cortex to speech perception.",
+  "methods_description": "MEG was acquired with a 275-channel whole-head axial gradiometer CTF system at 1200 Hz (300 Hz online low-pass, 60 Hz power line) at the Rotman Research Institute, Baycrest. Participants judged pairs of Canadian-English monosyllabic CVC words in speech-shaped noise (+3, 0, -3 dB SNR) as identical or different. Original CTF .ds data were converted to header-anonymized .fif files with MNE-Python and MNE-BIDS.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,18 +37,18 @@
       "term": "MEG"
     },
     {
-      "term": "phonological discrimination"
-    },
-    {
-      "term": "speech in noise"
-    },
-    {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "auditory perception"
+      "term": "phonological discrimination"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "speech in noise"
     }
   ],
   "related_identifiers": [
@@ -86,7 +86,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "9c27ae27b97df6c3bd0d3b3185eeb1eb6ef3f76d761a32ed6e8c7e82972d023f"
+  "source_hash": "f4e82f1937425041e58696905bb602c23cdcae89c1263baaa57d749be8c47ca3"
 }
