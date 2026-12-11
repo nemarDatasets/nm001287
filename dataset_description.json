@@ -15,7 +15,7 @@
     }
   ],
   "License": "CC-BY-NC-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "This study was approved by the Baycrest Research Ethics Board (project #19-33). All participants provided written informed consent and received financial compensation for their time."
   ],
@@ -25,7 +25,8 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.5683/SP3/WLOAC6",
-      "DOI": "10.5683/SP3/WLOAC6"
+      "DOI": "10.5683/SP3/WLOAC6",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
