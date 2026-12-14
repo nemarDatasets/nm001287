@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001287-blue)](https://doi.org/10.82901/nemar.nm001287)
+
 # Left Motor Cortex Contributes to Auditory Phonological Discrimination
 
 ## Overview
